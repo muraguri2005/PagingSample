@@ -6,7 +6,7 @@ buildscript {
         mavenCentral()
     }
     dependencies {
-        classpath 'com.android.tools.build:gradle:9.3.2'
+        classpath 'com.android.tools.build:gradle:9.4.0'
         classpath 'com.google.devtools.ksp:com.google.devtools.ksp.gradle.plugin:2.3.6'
     }
 }
@@ -31,7 +31,7 @@ ext {
     retrofitVersion = '3.0.0'
     okhttpLoggingInterceptorVersion = '5.5.0'
     coroutines = '1.11.0'
-    roomVersion = '2.8.4'
+    roomVersion = '2.8.5'
     supportLibVersion = '1.8.0'
     constraintLayoutVersion = '2.2.2'
     pagingVersion = '3.5.1'
